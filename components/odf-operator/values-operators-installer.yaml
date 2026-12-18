@@ -14,6 +14,6 @@ operators:
   name: odf-operator
   source: redhat-operators
   sourceNamespace: openshift-marketplace
-  csv: odf-operator.v5.0.0-rhodf
+  csv: odf-operator.v4.22.12-rhodf # odf-operator.v5.0.0-rhodf
   namespace: openshift-storage
   installPlanVerifierActiveDeadlineSeconds: 1200

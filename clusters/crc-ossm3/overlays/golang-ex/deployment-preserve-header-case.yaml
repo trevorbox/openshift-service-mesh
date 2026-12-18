@@ -4,9 +4,8 @@ metadata:
   name: golang-ex-featurea
   namespace: golang-ex
 spec:
-  template:
-    spec:
-      replicas: 2
+  replicas: 2
+  template:    
     metadata:
       annotations:
         proxy.istio.io/config: |

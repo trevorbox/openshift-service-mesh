@@ -5,8 +5,9 @@ metadata:
   namespace: golang-ex
 spec:
   template:
-    metadata:
+    spec:
       replicas: 2
+    metadata:
       annotations:
         proxy.istio.io/config: |
           proxyHeaders:

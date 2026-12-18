@@ -9,7 +9,7 @@ operatorGroups:
   targetOwnNamespace: true
 
 operators:
-- channel: stable-5.0
+- channel: stable-4.22 # stable-5.0
   installPlanApproval: Manual
   name: odf-operator
   source: redhat-operators

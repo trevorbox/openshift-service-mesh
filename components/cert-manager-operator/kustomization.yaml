@@ -11,3 +11,4 @@ helmCharts:
 resources:
   - namespace-cert-manager.yaml
   - servicemonitor-cert-manager.yaml
+  - certmanager-cluster.yaml

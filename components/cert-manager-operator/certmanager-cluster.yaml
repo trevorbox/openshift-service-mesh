@@ -1,0 +1,10 @@
+apiVersion: operator.openshift.io/v1alpha1
+kind: CertManager
+metadata:
+  name: cluster
+  annotations:
+    argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
+spec:
+  controllerConfig:
+    overrideArgs:
+      - '--enable-certificate-owner-ref=true'

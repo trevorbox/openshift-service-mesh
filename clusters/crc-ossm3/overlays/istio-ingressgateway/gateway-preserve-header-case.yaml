@@ -4,6 +4,7 @@ metadata:
   name: istio-ingressgateway
   namespace: istio-ingress
 spec:
+  replicas: 2
   template:
     metadata:
       annotations:

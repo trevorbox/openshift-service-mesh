@@ -14,6 +14,6 @@ operators:
   name: rhbk-operator
   source: redhat-operators
   sourceNamespace: openshift-marketplace
-  csv: 26.6.10-opr.1
+  csv: rhbk-operator.v26.6.10-opr.1
   namespace: rhbk
   installPlanVerifierActiveDeadlineSeconds: 1200

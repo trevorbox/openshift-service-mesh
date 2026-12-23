@@ -419,3 +419,12 @@ applications:
   #   # project: team1
   #   source:
   #     path: components/spring-boot-demo2
+
+  rhbk-operator:
+    annotations:
+      argocd.argoproj.io/compare-options: IgnoreExtraneous
+      argocd.argoproj.io/sync-wave: '1'
+    destination:
+      namespace: rhbk
+    source:
+      path: components/rhbk-operator

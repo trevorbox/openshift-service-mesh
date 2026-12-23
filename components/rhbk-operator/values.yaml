@@ -1,0 +1,19 @@
+installRequiredPythonLibraries: false
+approveManualInstallPlanViaHook: true
+
+installPlanApproverAndVerifyJobsImage: quay.io/trevorbox/installplanapproverandverifier:4.16.0 # quay.io/openshift/origin-cli:4.16
+
+operatorGroups:
+- name: rhbk
+  targetOwnNamespace: true
+  createNamespace: true
+
+operators:
+- channel: stable-v26.6
+  installPlanApproval: Manual
+  name: rhbk-operator
+  source: redhat-operators
+  sourceNamespace: openshift-marketplace
+  csv: 26.6.10-opr.1
+  namespace: rhbk
+  installPlanVerifierActiveDeadlineSeconds: 1200
